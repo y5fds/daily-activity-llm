@@ -1,0 +1,14 @@
+﻿dimension,group,person_days,people,households
+All,All,4383,2938,1965
+Age,18–34,1196,658,497
+Age,35–54,1593,961,705
+Age,55 or older,1594,1319,977
+Gender,Male,2011,1432,1336
+Gender,Female,2297,1464,1386
+Gender,Nonbinary or other,75,42,39
+Employment status,Full-time employee,2361,1384,1104
+Employment status,Part-time employee,369,242,229
+Employment status,Self-employed,222,168,152
+Employment status,No paid employment,1431,1144,889
+Day type,Weekday,3925,2924,1956
+Day type,Weekend,458,289,221

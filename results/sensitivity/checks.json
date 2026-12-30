@@ -1,0 +1,9 @@
+{
+  "candidate_count": 12800,
+  "expected_candidate_count": 12800,
+  "all_candidate_minutes_sum_1440": true,
+  "all_candidate_travel_positive": true,
+  "grid_rows": 25,
+  "best_M": 64,
+  "best_tau": 0.48
+}

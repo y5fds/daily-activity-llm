@@ -1,0 +1,17 @@
+﻿{
+  "experiment": "zero_shot_llm_ablation",
+  "model": "glm-5.3-flash",
+  "evaluation_person_days": 200,
+  "candidate_count_per_person_day": 64,
+  "candidate_count": 12800,
+  "individual_metrics": {
+    "jaccard_similarity": 0.4480833333,
+    "exact_match_rate": 0.065,
+    "brier_score": 0.2540352376,
+    "duration_mae_minutes": 64.76697917,
+    "travel_mae_minutes": 54.493
+  },
+  "aggregate_notes": "Aggregate quantities use the mean over all 64 candidates per person-day; no person-level records are included in this release.",
+  "total_tokens": 5788580,
+  "status": "completed"
+}

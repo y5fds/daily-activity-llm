@@ -1,0 +1,7 @@
+﻿{
+  "person_day_keys": ["person_id", "household_id", "day_id"],
+  "attributes": ["age_years", "gender", "employment", "education", "household_income_category", "household_children", "household_vehicle_count", "household_size", "can_drive", "day_of_week"],
+  "participation_columns": ["work_study", "maintenance", "dining", "leisure", "escort", "other"],
+  "duration_columns": ["home", "work_study", "maintenance", "dining", "leisure", "escort", "other", "travel"],
+  "constraints": {"daily_budget_minutes": 1440, "participation_values": [0, 1], "durations_nonnegative": true}
+}

@@ -1,0 +1,20 @@
+﻿{
+  "proposed_method": {
+    "llm_model": "glm-5.3-flash",
+    "reference_adults": 200,
+    "reference_person_days": 1147,
+    "retrieval_size_M": 64,
+    "loading_temperature_tau": 0.12,
+    "daily_time_budget_minutes": 1440,
+    "candidate_loss_weights": {
+      "participation": 0.5,
+      "time_allocation": 0.5
+    }
+  },
+  "evaluation": {
+    "evaluation_person_days": 4383,
+    "out_of_home_activity_categories": 6,
+    "time_use_components": 8
+  },
+  "baselines": ["MDCEV", "KNN", "MLP", "CVAE"]
+}

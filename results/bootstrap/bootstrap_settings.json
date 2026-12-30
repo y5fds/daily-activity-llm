@@ -1,0 +1,13 @@
+﻿{
+  "resampling_unit": "household",
+  "replications": 5000,
+  "sampling": "with replacement",
+  "confidence_level": 0.95,
+  "ci_method": "percentile",
+  "random_seed": 20261229,
+  "person_days": 4383,
+  "households": 1965,
+  "individuals": 2938,
+  "model_files": ["Our method", "MDCEV", "KNN", "MLP", "CVAE"],
+  "model_file_note": "Person-level model files are excluded from the public release."
+}

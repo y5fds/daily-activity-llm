@@ -1,0 +1,17 @@
+{
+  "selection_rule": "lowest pooled mean joint loss; ties M ascending then tau ascending",
+  "M": 64,
+  "tau": 0.48,
+  "joint_loss": 0.3475175057870312,
+  "metrics": {
+    "person_days": 200.0,
+    "joint_loss": 0.3475175057870312,
+    "jaccard": 0.47200000000000003,
+    "duration_mae_minutes": 60.1326041666625,
+    "travel_mae_minutes": 53.413333333299995,
+    "brier": 0.18790431555885648,
+    "participation_rate_mae_percent": 5.136897948042895,
+    "conditional_mean_duration_mae_minutes": 10.024068271766074,
+    "mean_daily_duration_mae_minutes": 9.828863332043653
+  }
+}
